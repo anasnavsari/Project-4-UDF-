@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 3 </title>
+</head>
+<body>
+
+    <h1>Question  3</h1>
+    <p>  Write a JavaScript program to find which number is greter in 4 numbers using nested if else. (using simple function) </p>
+    <p> open terminal to see results </p>
+
+
+<script>
+
+
+function findGreatest(a, b, c, d) {
+    if (a > b) {
+        if (a > c) {
+            if (a > d) {
+                console.log(a + " is greatest");
+            } else {
+                console.log(d + " is greatest");
+            }
+        } else {
+            if (c > d) {
+                console.log(c + " is greatest");
+            } else {
+                console.log(d + " is greatest");
+            }
+        }
+    } else {
+        if (b > c) {
+            if (b > d) {
+                console.log(b + " is greatest");
+            } else {
+                console.log(d + " is greatest");
+            }
+        } else {
+            if (c > d) {
+                console.log(c + " is greatest");
+            } else {
+                console.log(d + " is greatest");
+            }
+        }
+    }
+}
+
+findGreatest(12, 25, 7, 19);
+
+
+
+</script>
+
+
+
+</body>
+</html>

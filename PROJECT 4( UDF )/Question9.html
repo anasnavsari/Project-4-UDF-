@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 9</title>
+</head>
+<body>
+
+    <h1>Question 9</h1>
+    <p>  Write a JavaScript   program to input angles of a triangle and check whether triangle is valid or not.(using all function) </p>
+    <p> open terminal to see results </p>
+
+
+<script>
+
+
+// 1. Simple function with return
+function isTriangleWithReturn(a, b, c) {
+    if (a + b + c === 180) {
+        return "Triangle is valid";
+    } else {
+        return "Triangle is not valid";
+    }
+}
+console.log(isTriangleWithReturn(60, 60, 60));
+
+// 2. No return with parameter
+function isTriangleNoReturn(a, b, c) {
+    if (a + b + c === 180) {
+        console.log("Triangle is valid");
+    } else {
+        console.log("Triangle is not valid");
+    }
+}
+isTriangleNoReturn(90, 45, 45);
+
+// 3. No return no parameter
+function isTriangleNoReturnNoParam() {
+    let a = 100, b = 40, c = 40;
+    if (a + b + c === 180) {
+        console.log("Triangle is valid");
+    } else {
+        console.log("Triangle is not valid");
+    }
+}
+isTriangleNoReturnNoParam();
+
+// 4. Return with parameter
+function isTriangleReturnWithParam(a, b, c) {
+    return (a + b + c === 180) ? "Triangle is valid" : "Triangle is not valid";
+}
+console.log(isTriangleReturnWithParam(80, 50, 50));
+
+
+
+</script>
+
+
+
+</body>
+</html>

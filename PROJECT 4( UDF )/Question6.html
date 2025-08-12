@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 6</title>
+</head>
+<body>
+
+    <h1>Question  6</h1>
+    <p>  .Write a javascript Program to perform a swapping of two variables.(all function use) </p>
+    <p> open terminal to see results </p>
+
+
+<script>
+
+// 1. Simple function with return
+function swapWithReturn(a, b) {
+    let temp = a;
+    a = b;
+    b = temp;
+    return [a, b];
+}
+let result1 = swapWithReturn(5, 10);
+console.log("Swap with return:", result1[0], result1[1]);
+
+// 2. No return with parameter
+function swapNoReturn(a, b) {
+    let temp = a;
+    a = b;
+    b = temp;
+    console.log("Swap no return:", a, b);
+}
+swapNoReturn(7, 14);
+
+// 3. No return no parameter
+function swapNoReturnNoParam() {
+    let a = 20, b = 30;
+    let temp = a;
+    a = b;
+    b = temp;
+    console.log("Swap no return no param:", a, b);
+}
+swapNoReturnNoParam();
+
+// 4. Return with parameter
+function swapReturnWithParam(a, b) {
+    let temp = a;
+    a = b;
+    b = temp;
+    return [a, b];
+}
+let result2 = swapReturnWithParam(100, 200);
+console.log("Swap return with param:", result2[0], result2[1]);
+
+
+
+
+</script>
+
+
+
+</body>
+</html>

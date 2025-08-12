@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 10</title>
+</head>
+<body>
+
+    <h1>Question 10</h1>
+    <p>  Write a JavaScript program to decide that you eligible for voting? (using all function) </p>
+    <p> open terminal to see results </p>
+
+
+<script>
+
+// 1. Simple function with return
+function isEligibleWithReturn(age) {
+    if (age >= 18) {
+        return "Eligible for voting";
+    } else {
+        return "Not eligible for voting";
+    }
+}
+console.log(isEligibleWithReturn(20));
+
+// 2. No return with parameter
+function isEligibleNoReturn(age) {
+    if (age >= 18) {
+        console.log("Eligible for voting");
+    } else {
+        console.log("Not eligible for voting");
+    }
+}
+isEligibleNoReturn(15);
+
+// 3. No return no parameter
+function isEligibleNoReturnNoParam() {
+    let age = 25;
+    if (age >= 18) {
+        console.log("Eligible for voting");
+    } else {
+        console.log("Not eligible for voting");
+    }
+}
+isEligibleNoReturnNoParam();
+
+// 4. Return with parameter
+function isEligibleReturnWithParam(age) {
+    return (age >= 18) ? "Eligible for voting" : "Not eligible for voting";
+}
+console.log(isEligibleReturnWithParam(17));
+
+
+
+
+</script>
+
+
+
+</body>
+</html>
